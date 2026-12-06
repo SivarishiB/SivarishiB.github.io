@@ -170,6 +170,11 @@ footer{border-top:1px solid var(--line);padding-block:20px;font:400 12px var(--f
 .proj{padding:22px;border-top:3px solid var(--accent);box-shadow:0 12px 24px -26px var(--ink)}
 .proj .tag{line-height:1.45}
 .proj .stack{margin-top:auto}
+#night-guardian{scroll-margin-top:80px}
+.project-demo{margin:0}
+.project-demo video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--code-bg);border-radius:8px}
+.project-demo figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.project-demo figcaption a{color:var(--accent);text-underline-offset:3px}
 .proj a.link{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;background:var(--accent-soft);border-radius:7px;font-weight:600}
 .email{color:var(--accent);text-underline-offset:4px}
 @media (max-width:880px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -267,11 +272,17 @@ footer{border-top:1px solid var(--line);padding-block:20px;font:400 12px var(--f
     <div class="wrap">
       <div class="sec-head"><h2>Selected projects</h2></div>
       <div class="projects">
-        <article class="proj">
+        <article class="proj" id="night-guardian">
           <span class="tag">AI · Computer vision</span>
           <h3>Night Guardian</h3>
           <p>A computer vision prototype that recognises a distress hand sign in a camera feed and sends an email alert with a screenshot, timestamp, and location.</p>
           <div class="stack"><span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>MediaPipe</span></div>
+          <figure class="project-demo">
+            <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Night Guardian animated demo">
+              <source src="assets/night-guardian-demo.mp4" type="video/mp4">
+            </video>
+            <figcaption><a href="assets/night-guardian-demo.mp4">Open the 30-second demo</a> · Silent animation</figcaption>
+          </figure>
           <a class="link" href="https://github.com/SivarishiB/Night-Guardian" target="_blank" rel="noopener" aria-label="Night Guardian on GitHub (opens in a new tab)">View on GitHub <span aria-hidden="true">↗</span></a>
         </article>
         <article class="proj">
